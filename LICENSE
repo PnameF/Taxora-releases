@@ -1,21 +1,351 @@
-MIT License
+TAXORA SOFTWARE LICENSE AGREEMENT
+สัญญาอนุญาตให้ใช้ซอฟต์แวร์ TAXORA
 
-Copyright (c) 2026 PnameF
+Copyright (c) 2026 PnameF. All rights reserved.
+ลิขสิทธิ์ (c) 2026 PnameF สงวนลิขสิทธิ์ทุกประการ
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This agreement is provided in English and Thai. Both versions are binding.
+If the two versions are inconsistent, the Thai version prevails.
+สัญญานี้จัดทำเป็นภาษาอังกฤษและภาษาไทย มีผลผูกพันทั้งสองฉบับ
+หากข้อความทั้งสองฉบับขัดแย้งกัน ให้ถือตามฉบับภาษาไทยเป็นหลัก
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+================================================================================
+                                ENGLISH VERSION
+================================================================================
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+PLEASE READ THIS AGREEMENT CAREFULLY. BY DOWNLOADING, INSTALLING, COPYING,
+ACCESSING, OR USING THE SOFTWARE, OR BY SELECTING "I AGREE" OR A SIMILAR OPTION
+DURING INSTALLATION, YOU AGREE TO BE BOUND BY THIS AGREEMENT. IF YOU DO NOT
+AGREE, DO NOT DOWNLOAD, INSTALL, OR USE THE SOFTWARE, AND DELETE ANY COPIES IN
+YOUR POSSESSION.
+
+1. DEFINITIONS
+
+1.1 "Licensor" means PnameF, the author and sole owner of all copyright and
+    other intellectual property rights in the Software.
+1.2 "Software" means the Taxora application, including its installers,
+    executable files, update files, libraries, data files, user interface,
+    graphics, text, documentation, and any updates, upgrades, patches, or new
+    versions provided by the Licensor, in whole or in part, and in any form or
+    medium.
+1.3 "You" means the individual or legal entity that downloads, installs, or
+    uses the Software.
+1.4 "Official Source" means the GitHub repository
+    https://github.com/PnameF/Taxora-releases and any other channel that the
+    Licensor expressly designates in writing.
+1.5 "Distribute" means to make the Software, or any part of it, available to
+    any other person by any means, whether or not for payment, including
+    sending, sharing, passing on, giving, selling, renting, leasing, lending,
+    sublicensing, uploading, re-uploading, mirroring, hosting, posting on a
+    website, file-sharing service, cloud storage link, chat group, social
+    network, peer-to-peer network, or storage medium, or bundling it with
+    other products or services.
+
+2. OWNERSHIP
+
+2.1 The Software is licensed, not sold. The Licensor retains all right, title,
+    and interest in and to the Software, including all copyright, trade
+    secrets, trademarks, and other intellectual property rights.
+2.2 The Software is protected by the Copyright Act B.E. 2537 (1994) of
+    Thailand, as amended, international copyright treaties, and other
+    applicable laws.
+2.3 Any rights not expressly granted to You in this agreement are reserved by
+    the Licensor. No right or license is granted by implication, estoppel, or
+    otherwise.
+
+3. LICENSE GRANT
+
+Subject to Your continued compliance with this agreement, the Licensor grants
+You a limited, personal, non-exclusive, non-transferable, non-sublicensable,
+revocable license to:
+
+    (a) download the Software only from the Official Source;
+    (b) install and use the Software on computers that You own or control,
+        solely for Your own personal use or for the internal management of
+        Your own tax affairs; and
+    (c) make one backup copy of the installer solely for reinstalling the
+        Software on Your own computers.
+
+4. RESTRICTIONS
+
+Except as expressly permitted in Section 3, or with the prior written
+permission of the Licensor, You must not, and must not permit or assist any
+other person to:
+
+    (a) Distribute the Software, its installer, or any part of it, in any
+        manner or through any channel described in Section 1.5, whether in
+        original or modified form, and whether free of charge or for payment;
+    (b) copy the Software, except as permitted in Section 3;
+    (c) sell, resell, rent, lease, lend, sublicense, assign, or otherwise
+        transfer the Software or any rights in it;
+    (d) use the Software to provide services to third parties on a commercial,
+        time-sharing, service-bureau, or software-as-a-service basis;
+    (e) modify, adapt, translate, or create derivative works of the Software;
+    (f) reverse engineer, decompile, disassemble, unpack, or otherwise attempt
+        to derive the source code, structure, or algorithms of the Software,
+        except to the extent that such restriction is expressly prohibited by
+        applicable law;
+    (g) remove, alter, or obscure any copyright notice, trademark, license
+        terms, or other proprietary notice in or on the Software;
+    (h) circumvent, disable, or interfere with the update mechanism or any
+        technical protection in the Software;
+    (i) represent the Software, or any part of it, as Your own work, or use
+        the name "Taxora" or the Licensor's name to promote any product or
+        service without the Licensor's prior written permission; or
+    (j) use the Software for any unlawful purpose.
+
+Sharing a link to the Official Source so that another person can download the
+Software directly from it is not Distribution and is permitted. Each person who
+downloads the Software must accept this agreement individually.
+
+5. REQUESTING PERMISSION
+
+Any permission under this agreement is valid only if it is given in writing by
+the Licensor and expressly identifies the permitted activity. Permission given
+for one purpose, person, or occasion does not extend to any other. Requests
+for permission may be sent to the Licensor through https://github.com/PnameF.
+
+6. UPDATES
+
+The Software may automatically check for, download, and install updates from
+the Official Source. Each update forms part of the Software and is governed by
+this agreement, unless it is accompanied by a different agreement, in which
+case that agreement governs. The Licensor has no obligation to provide updates,
+support, or maintenance and may modify or discontinue the Software at any time.
+
+7. YOUR DATA
+
+The Software stores the data You enter only on Your own computer and does not
+store images or document files that You scan. You are solely responsible for
+the accuracy of Your data, for keeping backups of it, and for the security of
+Your computer.
+
+8. NOT TAX, LEGAL, OR ACCOUNTING ADVICE
+
+The Software provides estimates to assist with planning only. It does not
+provide tax, legal, accounting, or financial advice, does not file returns with
+the Revenue Department or any government authority, and may not reflect the
+latest laws, regulations, or official interpretations. You are solely
+responsible for verifying all results and for any return You file or tax You
+pay.
+
+9. DISCLAIMER OF WARRANTIES
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED
+"AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND,
+WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING ANY WARRANTY OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, NON-INFRINGEMENT,
+OR UNINTERRUPTED OR ERROR-FREE OPERATION.
+
+10. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL THE
+LICENSOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, OR
+REVENUE, OR FOR ANY TAX, SURCHARGE, PENALTY, FINE, OR INTEREST, ARISING OUT OF
+OR IN CONNECTION WITH THE SOFTWARE OR THIS AGREEMENT, HOWEVER CAUSED AND UNDER
+ANY THEORY OF LIABILITY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+NOTHING IN THIS AGREEMENT EXCLUDES ANY LIABILITY THAT CANNOT BE EXCLUDED UNDER
+APPLICABLE LAW.
+
+11. TERMINATION
+
+11.1 This agreement is effective until terminated.
+11.2 This agreement and the license granted to You terminate automatically and
+     immediately, without notice, if You breach any of its terms. The Licensor
+     may also terminate it at any time by written notice.
+11.3 Upon termination, You must immediately stop using the Software and delete
+     all copies of it, including installers and backup copies, in Your
+     possession or control.
+11.4 Sections 1, 2, 4, 8, 9, 10, 11, 12, and 13 survive termination.
+
+12. ENFORCEMENT
+
+Any use, copying, or Distribution of the Software outside the scope of this
+agreement is an infringement of the Licensor's copyright and a breach of this
+agreement. The Licensor reserves the right to take any civil and criminal
+action available under applicable law, including seeking injunctive relief,
+damages, and the removal of unauthorized copies, and to recover reasonable
+legal costs to the extent permitted by law.
+
+13. GENERAL
+
+13.1 Governing law and jurisdiction. This agreement is governed by and
+     construed in accordance with the laws of the Kingdom of Thailand. The
+     courts of the Kingdom of Thailand have exclusive jurisdiction over any
+     dispute arising out of or in connection with this agreement.
+13.2 Severability. If any provision of this agreement is held invalid or
+     unenforceable, it will be enforced to the maximum extent permissible, and
+     the remaining provisions will remain in full force and effect.
+13.3 No waiver. A failure or delay by the Licensor in enforcing any right does
+     not waive that right.
+13.4 Assignment. You may not assign or transfer this agreement or any rights
+     under it. The Licensor may assign this agreement without restriction.
+13.5 Entire agreement. This agreement is the entire agreement between You and
+     the Licensor regarding the Software and supersedes any prior terms,
+     including any license previously published with the Software. It may be
+     amended only in writing by the Licensor.
+
+================================================================================
+                                  ฉบับภาษาไทย
+================================================================================
+
+โปรดอ่านสัญญานี้โดยละเอียด การดาวน์โหลด ติดตั้ง ทำสำเนา เข้าถึง หรือใช้งาน
+ซอฟต์แวร์ หรือการกด "ยอมรับ" (I Agree) หรือตัวเลือกที่มีความหมายทำนองเดียวกัน
+ระหว่างการติดตั้ง ถือว่าท่านตกลงผูกพันตามสัญญานี้ หากท่านไม่ยอมรับ ห้ามดาวน์โหลด
+ติดตั้ง หรือใช้งานซอฟต์แวร์ และให้ลบสำเนาทั้งหมดที่อยู่ในความครอบครองของท่าน
+
+ข้อ 1. คำนิยาม
+
+1.1 "ผู้อนุญาต" หมายถึง PnameF ผู้สร้างสรรค์และเจ้าของแต่เพียงผู้เดียวของลิขสิทธิ์
+    และทรัพย์สินทางปัญญาอื่นทั้งหมดในซอฟต์แวร์
+1.2 "ซอฟต์แวร์" หมายถึง โปรแกรม Taxora รวมถึงไฟล์ติดตั้ง ไฟล์โปรแกรม ไฟล์อัปเดต
+    ไลบรารี ไฟล์ข้อมูล ส่วนติดต่อผู้ใช้ ภาพกราฟิก ข้อความ เอกสารประกอบ และการปรับปรุง
+    การอัปเกรด แพตช์ หรือเวอร์ชันใหม่ใด ๆ ที่ผู้อนุญาตจัดให้ ไม่ว่าทั้งหมดหรือบางส่วน
+    และไม่ว่าอยู่ในรูปแบบหรือสื่อใด
+1.3 "ท่าน" หมายถึง บุคคลธรรมดาหรือนิติบุคคลที่ดาวน์โหลด ติดตั้ง หรือใช้งานซอฟต์แวร์
+1.4 "แหล่งเผยแพร่ทางการ" หมายถึง GitHub repository
+    https://github.com/PnameF/Taxora-releases และช่องทางอื่นที่ผู้อนุญาตกำหนด
+    ไว้อย่างชัดแจ้งเป็นลายลักษณ์อักษร
+1.5 "แจกจ่าย" หมายถึง การทำให้ซอฟต์แวร์หรือส่วนใดของซอฟต์แวร์ไปถึงหรือพร้อมให้
+    บุคคลอื่นได้รับ ไม่ว่าด้วยวิธีใด และไม่ว่าจะมีค่าตอบแทนหรือไม่ ซึ่งรวมถึงการส่ง
+    การแบ่งปัน การส่งต่อ การให้ การขาย การให้เช่า การให้ยืม การอนุญาตช่วง
+    การอัปโหลด การอัปโหลดซ้ำ การทำสำเนาไปไว้ที่อื่น (mirror) การฝากไฟล์ (host)
+    การโพสต์บนเว็บไซต์ บริการฝากไฟล์ ลิงก์คลาวด์ กลุ่มแชต สื่อสังคมออนไลน์
+    เครือข่ายแบบ peer-to-peer หรือสื่อบันทึกข้อมูล หรือการรวมซอฟต์แวร์ไว้กับ
+    สินค้าหรือบริการอื่น
+
+ข้อ 2. ความเป็นเจ้าของ
+
+2.1 ซอฟต์แวร์นี้เป็นการอนุญาตให้ใช้สิทธิ มิใช่การขาย ผู้อนุญาตยังคงเป็นเจ้าของ
+    สิทธิ กรรมสิทธิ์ และผลประโยชน์ทั้งปวงในซอฟต์แวร์ รวมถึงลิขสิทธิ์ ความลับทาง
+    การค้า เครื่องหมายการค้า และทรัพย์สินทางปัญญาอื่นทั้งหมด
+2.2 ซอฟต์แวร์ได้รับความคุ้มครองตามพระราชบัญญัติลิขสิทธิ์ พ.ศ. 2537 และที่แก้ไข
+    เพิ่มเติม สนธิสัญญาระหว่างประเทศว่าด้วยลิขสิทธิ์ และกฎหมายอื่นที่เกี่ยวข้อง
+2.3 สิทธิใดที่มิได้อนุญาตให้แก่ท่านไว้อย่างชัดแจ้งในสัญญานี้ ถือเป็นสิทธิที่ผู้อนุญาต
+    สงวนไว้ทั้งสิ้น และไม่มีการให้สิทธิหรือการอนุญาตใดโดยปริยาย โดยกฎหมายปิดปาก
+    หรือโดยประการอื่น
+
+ข้อ 3. การอนุญาตให้ใช้สิทธิ
+
+ภายใต้เงื่อนไขว่าท่านปฏิบัติตามสัญญานี้ตลอดเวลา ผู้อนุญาตให้สิทธิแก่ท่านแบบจำกัด
+เฉพาะตัว ไม่ผูกขาด โอนไม่ได้ อนุญาตช่วงไม่ได้ และเพิกถอนได้ ดังนี้
+
+    (ก) ดาวน์โหลดซอฟต์แวร์จากแหล่งเผยแพร่ทางการเท่านั้น
+    (ข) ติดตั้งและใช้งานซอฟต์แวร์บนคอมพิวเตอร์ที่ท่านเป็นเจ้าของหรือมีอำนาจควบคุม
+        เพื่อการใช้งานส่วนตัวของท่าน หรือเพื่อจัดการเรื่องภาษีของท่านเองภายใน
+        เท่านั้น และ
+    (ค) ทำสำเนาไฟล์ติดตั้งสำรองได้หนึ่งชุด เพื่อใช้ติดตั้งซอฟต์แวร์ใหม่บน
+        คอมพิวเตอร์ของท่านเองเท่านั้น
+
+ข้อ 4. ข้อห้าม
+
+เว้นแต่ได้รับอนุญาตไว้อย่างชัดแจ้งตามข้อ 3 หรือได้รับอนุญาตเป็นลายลักษณ์อักษร
+จากผู้อนุญาตล่วงหน้า ท่านต้องไม่กระทำ และต้องไม่ยินยอมหรือช่วยเหลือให้บุคคลอื่น
+กระทำการดังต่อไปนี้
+
+    (ก) แจกจ่าย หรือส่งต่อซอฟต์แวร์ ไฟล์ติดตั้ง หรือส่วนใดของซอฟต์แวร์ ด้วยวิธีการ
+        หรือช่องทางใด ๆ ตามข้อ 1.5 ไม่ว่าในรูปแบบเดิมหรือที่ดัดแปลงแล้ว และไม่ว่า
+        จะไม่คิดค่าตอบแทนหรือมีค่าตอบแทน
+    (ข) ทำสำเนาซอฟต์แวร์ เว้นแต่ที่อนุญาตไว้ในข้อ 3
+    (ค) ขาย ขายต่อ ให้เช่า ให้เช่าซื้อ ให้ยืม อนุญาตช่วง โอน หรือจำหน่ายจ่ายโอน
+        ซอฟต์แวร์หรือสิทธิใด ๆ ในซอฟต์แวร์ด้วยประการอื่น
+    (ง) ใช้ซอฟต์แวร์เพื่อให้บริการแก่บุคคลภายนอกในเชิงพาณิชย์ ในลักษณะแบ่งเวลาใช้
+        รับทำแทน หรือให้บริการซอฟต์แวร์ผ่านเครือข่าย
+    (จ) ดัดแปลง แปล หรือสร้างงานต่อเนื่องจากซอฟต์แวร์
+    (ฉ) ทำวิศวกรรมย้อนกลับ ถอดรหัส แยกส่วน แตกไฟล์ หรือพยายามเข้าถึงซอร์สโค้ด
+        โครงสร้าง หรืออัลกอริทึมของซอฟต์แวร์ เว้นแต่กฎหมายที่ใช้บังคับห้ามมิให้
+        จำกัดสิทธิดังกล่าวไว้โดยชัดแจ้ง
+    (ช) ลบ แก้ไข หรือปกปิดประกาศลิขสิทธิ์ เครื่องหมายการค้า เงื่อนไขการอนุญาต
+        หรือประกาศแสดงความเป็นเจ้าของอื่นใดในหรือบนซอฟต์แวร์
+    (ซ) หลีกเลี่ยง ปิดการทำงาน หรือแทรกแซงระบบอัปเดตหรือมาตรการทางเทคโนโลยีใด ๆ
+        ของซอฟต์แวร์
+    (ฌ) แสดงว่าซอฟต์แวร์หรือส่วนใดของซอฟต์แวร์เป็นผลงานของท่าน หรือใช้ชื่อ
+        "Taxora" หรือชื่อของผู้อนุญาตเพื่อส่งเสริมสินค้าหรือบริการใด โดยไม่ได้รับ
+        อนุญาตเป็นลายลักษณ์อักษรจากผู้อนุญาตล่วงหน้า หรือ
+    (ญ) ใช้ซอฟต์แวร์เพื่อวัตถุประสงค์ที่ขัดต่อกฎหมาย
+
+การส่งลิงก์ของแหล่งเผยแพร่ทางการเพื่อให้บุคคลอื่นดาวน์โหลดซอฟต์แวร์จากแหล่งนั้น
+ด้วยตนเอง ไม่ถือเป็นการแจกจ่ายและสามารถทำได้ ทั้งนี้ ผู้ดาวน์โหลดแต่ละรายต้อง
+ยอมรับสัญญานี้ด้วยตนเอง
+
+ข้อ 5. การขออนุญาต
+
+การอนุญาตใด ๆ ตามสัญญานี้จะมีผลเฉพาะเมื่อผู้อนุญาตให้ไว้เป็นลายลักษณ์อักษร
+และระบุการกระทำที่อนุญาตไว้อย่างชัดแจ้ง การอนุญาตสำหรับวัตถุประสงค์ บุคคล หรือ
+ครั้งใด ไม่ครอบคลุมถึงวัตถุประสงค์ บุคคล หรือครั้งอื่น ท่านสามารถติดต่อขออนุญาต
+จากผู้อนุญาตได้ทาง https://github.com/PnameF
+
+ข้อ 6. การอัปเดต
+
+ซอฟต์แวร์อาจตรวจหา ดาวน์โหลด และติดตั้งการอัปเดตจากแหล่งเผยแพร่ทางการโดย
+อัตโนมัติ การอัปเดตแต่ละครั้งถือเป็นส่วนหนึ่งของซอฟต์แวร์และอยู่ภายใต้สัญญานี้
+เว้นแต่มีสัญญาฉบับอื่นแนบมากับการอัปเดตนั้น ซึ่งให้ใช้สัญญาฉบับนั้นบังคับแทน
+ผู้อนุญาตไม่มีหน้าที่ต้องจัดให้มีการอัปเดต การสนับสนุน หรือการบำรุงรักษา และอาจ
+แก้ไขหรือยุติซอฟต์แวร์ได้ทุกเมื่อ
+
+ข้อ 7. ข้อมูลของท่าน
+
+ซอฟต์แวร์เก็บข้อมูลที่ท่านกรอกไว้ในคอมพิวเตอร์ของท่านเท่านั้น และไม่เก็บรูปภาพ
+หรือไฟล์เอกสารที่ท่านสแกน ท่านเป็นผู้รับผิดชอบแต่เพียงผู้เดียวต่อความถูกต้องของ
+ข้อมูล การสำรองข้อมูล และความปลอดภัยของคอมพิวเตอร์ของท่าน
+
+ข้อ 8. มิใช่คำปรึกษาด้านภาษี กฎหมาย หรือบัญชี
+
+ซอฟต์แวร์ให้ผลการประมาณการเพื่อช่วยวางแผนเท่านั้น มิใช่คำปรึกษาด้านภาษี กฎหมาย
+บัญชี หรือการเงิน ไม่ได้ยื่นแบบต่อกรมสรรพากรหรือหน่วยงานรัฐใด และอาจไม่เป็นไป
+ตามกฎหมาย ระเบียบ หรือแนวคำวินิจฉัยล่าสุด ท่านเป็นผู้รับผิดชอบแต่เพียงผู้เดียว
+ในการตรวจสอบผลลัพธ์ทั้งหมด และต่อแบบที่ยื่นหรือภาษีที่ชำระ
+
+ข้อ 9. การปฏิเสธการรับประกัน
+
+ภายในขอบเขตสูงสุดที่กฎหมายที่ใช้บังคับอนุญาต ซอฟต์แวร์นี้ให้ไว้ "ตามสภาพ" และ
+"ตามที่มี" พร้อมข้อบกพร่องทั้งปวง โดยไม่มีการรับประกันใด ๆ ไม่ว่าโดยชัดแจ้ง
+โดยปริยาย หรือตามกฎหมาย รวมถึงการรับประกันความเหมาะสมในเชิงพาณิชย์
+ความเหมาะสมกับวัตถุประสงค์เฉพาะ ความถูกต้อง การไม่ละเมิดสิทธิ หรือการทำงาน
+อย่างต่อเนื่องหรือปราศจากข้อผิดพลาด
+
+ข้อ 10. การจำกัดความรับผิด
+
+ภายในขอบเขตสูงสุดที่กฎหมายที่ใช้บังคับอนุญาต ผู้อนุญาตไม่ต้องรับผิดในความเสียหาย
+ใด ๆ ไม่ว่าทางตรง ทางอ้อม ความเสียหายโดยบังเอิญ ความเสียหายพิเศษ ความเสียหาย
+ต่อเนื่อง หรือค่าเสียหายเชิงลงโทษ หรือการสูญหายของข้อมูล กำไร หรือรายได้ หรือ
+ภาษี เงินเพิ่ม เบี้ยปรับ ค่าปรับ หรือดอกเบี้ยใด ๆ ที่เกิดจากหรือเกี่ยวเนื่องกับ
+ซอฟต์แวร์หรือสัญญานี้ ไม่ว่าจะเกิดขึ้นด้วยเหตุใดและตามหลักความรับผิดใด แม้จะได้รับ
+แจ้งถึงความเป็นไปได้ของความเสียหายนั้นแล้วก็ตาม ทั้งนี้ ไม่มีข้อความใดในสัญญานี้
+ยกเว้นความรับผิดที่ไม่อาจยกเว้นได้ตามกฎหมายที่ใช้บังคับ
+
+ข้อ 11. การสิ้นสุดของสัญญา
+
+11.1 สัญญานี้มีผลใช้บังคับจนกว่าจะสิ้นสุดลง
+11.2 สัญญานี้และสิทธิที่ท่านได้รับจะสิ้นสุดลงโดยอัตโนมัติทันทีโดยไม่ต้องบอกกล่าว
+     หากท่านฝ่าฝืนข้อกำหนดใดของสัญญานี้ และผู้อนุญาตอาจบอกเลิกสัญญานี้ได้
+     ทุกเมื่อโดยแจ้งเป็นลายลักษณ์อักษร
+11.3 เมื่อสัญญาสิ้นสุดลง ท่านต้องหยุดใช้ซอฟต์แวร์ทันที และลบสำเนาทั้งหมดของ
+     ซอฟต์แวร์ รวมถึงไฟล์ติดตั้งและสำเนาสำรองที่อยู่ในความครอบครองหรือควบคุม
+     ของท่าน
+11.4 ข้อ 1, 2, 4, 8, 9, 10, 11, 12 และ 13 ยังคงมีผลใช้บังคับต่อไปแม้สัญญานี้
+     สิ้นสุดลงแล้ว
+
+ข้อ 12. การบังคับใช้สิทธิ
+
+การใช้ ทำสำเนา หรือแจกจ่ายซอฟต์แวร์นอกขอบเขตของสัญญานี้ ถือเป็นการละเมิด
+ลิขสิทธิ์ของผู้อนุญาตและเป็นการผิดสัญญานี้ ผู้อนุญาตสงวนสิทธิที่จะดำเนินคดีทั้งทาง
+แพ่งและทางอาญาตามกฎหมายที่ใช้บังคับ รวมถึงการขอให้ศาลมีคำสั่งระงับการกระทำ
+การเรียกค่าเสียหาย และการให้ลบหรือนำสำเนาที่ไม่ได้รับอนุญาตออก ตลอดจนการเรียก
+ค่าใช้จ่ายทางกฎหมายตามสมควรเท่าที่กฎหมายอนุญาต
+
+ข้อ 13. ข้อกำหนดทั่วไป
+
+13.1 กฎหมายที่ใช้บังคับและเขตอำนาจศาล สัญญานี้อยู่ภายใต้และตีความตามกฎหมาย
+     แห่งราชอาณาจักรไทย และให้ศาลแห่งราชอาณาจักรไทยมีเขตอำนาจแต่เพียงผู้เดียว
+     ในการพิจารณาข้อพิพาทที่เกิดจากหรือเกี่ยวเนื่องกับสัญญานี้
+13.2 การแยกส่วนได้ หากข้อกำหนดใดของสัญญานี้ตกเป็นโมฆะหรือใช้บังคับไม่ได้
+     ให้บังคับข้อกำหนดนั้นเท่าที่กฎหมายอนุญาต และข้อกำหนดที่เหลือยังคงมีผล
+     ใช้บังคับอย่างสมบูรณ์
+13.3 การไม่สละสิทธิ การที่ผู้อนุญาตไม่ใช้หรือใช้สิทธิใดล่าช้า ไม่ถือเป็นการสละสิทธินั้น
+13.4 การโอนสิทธิ ท่านไม่อาจโอนสัญญานี้หรือสิทธิใด ๆ ตามสัญญานี้ ผู้อนุญาตอาจโอน
+     สัญญานี้ได้โดยไม่มีข้อจำกัด
+13.5 ข้อตกลงทั้งหมด สัญญานี้เป็นข้อตกลงทั้งหมดระหว่างท่านกับผู้อนุญาตเกี่ยวกับ
+     ซอฟต์แวร์ และใช้แทนข้อกำหนดใด ๆ ก่อนหน้า รวมถึงสัญญาอนุญาตที่เคยเผยแพร่
+     พร้อมซอฟต์แวร์ สัญญานี้จะแก้ไขได้โดยผู้อนุญาตทำเป็นลายลักษณ์อักษรเท่านั้น
