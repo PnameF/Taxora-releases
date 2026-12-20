@@ -61,7 +61,7 @@ Repository นี้ใช้สำหรับ **เผยแพร่ไฟล
 
 ## สัญญาอนุญาต
 
-Taxora เป็นซอฟต์แวร์ที่มีลิขสิทธิ์ สงวนสิทธิ์ทุกประการ ผู้ใช้ได้รับอนุญาตให้ดาวน์โหลด ติดตั้ง และใช้งานเพื่อตนเองเท่านั้น **ห้ามแจกจ่าย ส่งต่อ อัปโหลดซ้ำ ขาย หรือเผยแพร่ไฟล์ติดตั้งหรือส่วนใดของโปรแกรมโดยไม่ได้รับอนุญาตเป็นลายลักษณ์อักษรจากเจ้าของลิขสิทธิ์** หากต้องการแนะนำโปรแกรมให้ผู้อื่น โปรดส่งลิงก์ของ repository นี้แทนการส่งไฟล์
+Taxora เป็นซอฟต์แวร์ที่มีลิขสิทธิ์ สงวนสิทธิ์ทุกประการ ผู้ใช้ได้รับอนุญาตให้ดาวน์โหลด ติดตั้ง และใช้งานเพื่อตนเองเท่านั้น **ห้ามแจกจ่าย ส่งต่อ อัปโหลดซ้ำ ขาย หรือเผยแพร่ไฟล์ติดตั้งหรือส่วนใดของโปรแกรมโดยไม่ได้รับอนุญาตเป็นลายลักษณ์อักษรจากเจ้าของลิขสิทธิ์** ติดต่อขออนุญาตได้ที่อีเมล friendaly.stu@gmail.com หากต้องการแนะนำโปรแกรมให้ผู้อื่น โปรดส่งลิงก์ของ repository นี้แทนการส่งไฟล์
 
 รายละเอียดทั้งหมดอยู่ในไฟล์ [LICENSE](LICENSE)
 
@@ -132,6 +132,6 @@ Taxora's results are estimates intended only to help you plan. They are not lega
 
 ## License
 
-Taxora is proprietary software. All rights reserved. You may download, install, and use it for your own use only. **You may not distribute, pass on, re-upload, sell, or publish the installer or any part of the software without prior written permission from the copyright holder.** If you would like to recommend Taxora to someone, please share a link to this repository instead of the file.
+Taxora is proprietary software. All rights reserved. You may download, install, and use it for your own use only. **You may not distribute, pass on, re-upload, sell, or publish the installer or any part of the software without prior written permission from the copyright holder.** To request permission, email friendaly.stu@gmail.com. If you would like to recommend Taxora to someone, please share a link to this repository instead of the file.
 
 See [LICENSE](LICENSE) for the full terms.
